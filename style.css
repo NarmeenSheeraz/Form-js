@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(62, 82, 82);
+}
+
+
+
+.fform{
+    background-color: rgba(87, 122, 122, 0.623);
+    width: 55%;
+    margin: auto;
+    height: auto;
+    padding: 20px;
+    margin-top: 150px;
+    border-radius: 30px;
+}
+
+.formdecor{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aquamarine; */
+    width: 600px;
+    margin-bottom: 20px;
+    margin: auto;
+}
+
+.ms{
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(15, 60, 68);
+    padding: 10px 25px;
+    margin-top: 20px;
+    color: #fff;
+}
+
+.formdecor label{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.formdecor input{
+    width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+}
