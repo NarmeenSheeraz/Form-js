@@ -5,5 +5,9 @@ var email = document.getElementById("email")
 var cnic = document.getElementById("cnic")
 
 function details(){
-    document.getElementById("usena").innerHTML="Name:"userName
+    document.getElementById("usena").innerHTML="Name:" + userName
+    document.getElementById("usena").innerHTML="Name:" + userName
+    document.getElementById("usena").innerHTML="Name:" + userName
+    document.getElementById("usena").innerHTML="Name:" + userName
+    document.getElementById("usena").innerHTML="Name:" + userName
 }
